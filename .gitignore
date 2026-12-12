@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!SECURITY.md
+!skills/
+!skills/zagiq-conexoes/
+!skills/zagiq-conexoes/SKILL.md
+!skills/zagiq-conexoes/references/
+!skills/zagiq-conexoes/references/shopify.md
+!skills/zagiq-conexoes/references/claude.md
+!skills/zagiq-conexoes/references/meta.md
